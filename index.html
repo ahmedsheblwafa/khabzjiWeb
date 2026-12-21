@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khabzjiï — Home bakery, from one grain</title>
+  <meta name="description"
+    content="Khabzjiï is a home bakery. Sourdough loaves milled, folded, and baked by hand — from a single grain of wheat." />
+  <link rel="icon" href="assets/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600&family=Tangerine:wght@400;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__seed"></div>
+    <p class="loader__word">From one grain</p>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top">
+      <img src="assets/logo.jpeg" alt="Khabzjiï" />
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#story">Story</a>
+      <a href="#craft">Craft</a>
+      <a href="#loaves">Loaves</a>
+      <a href="#order">Order</a>
+    </nav>
+    <a class="nav__cta" href="#order">Reserve a loaf</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media" media-hidden="width < 768px">
+        <video autoplay muted loop playsinline poster="assets/hero-poster.jpg" aria-hidden="true">
+          <source src="assets/hero.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero__veil"></div>
+      <div class="hero__content">
+        <p class="eyebrow">A home bakery</p>
+        <h1>
+          From one grain<br />
+          <em>of wet earth</em>
+        </h1>
+        <p class="hero__lead">
+          Sourdough milled, folded, and fired in a kitchen — not a factory.
+          Every loaf begins as a seed waiting in the soil.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#order">Order this week</a>
+          <a class="btn btn--ghost" href="#story">The journey</a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#story">
+        <span>Scroll</span>
+        <i></i>
+      </a>
+    </section>
+
+    <section class="quote" id="story">
+      <div class="quote__inner">
+        <p class="script">Khabzjiï</p>
+        <blockquote>
+          Bread is not made. It is grown — first in the field, then in the
+          bowl, then in the quiet of a home oven.
+        </blockquote>
+        <p class="quote__note">Baked by hand, from our kitchen to yours.</p>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="split__copy">
+        <p class="eyebrow">Our story</p>
+        <h2>A bakery that still fits in a home</h2>
+        <p>
+          Khabzjiï is a small home bakery. No storefront, no night shift, no
+          industrial mixers. Just wheat, water, salt, time — and a kitchen
+          that smells of crust every morning.
+        </p>
+        <p>
+          We follow the grain the way it wants to be followed: harvested with
+          care, stone-milled when we bake, mixed by feel, folded until the
+          dough holds light. You taste the field in every slice.
+        </p>
+        <ul class="facts">
+          <li>
+            <strong>Home kitchen</strong>
+            <span>Small batches, never rushed</span>
+          </li>
+          <li>
+            <strong>Whole grain</strong>
+            <span>Milled close to bake day</span>
+          </li>
+          <li>
+            <strong>Wild yeast</strong>
+            <span>A living starter, fed daily</span>
+          </li>
+        </ul>
+      </div>
+      <figure class="split__photo">
+        <img src="assets/wheatfieldselection.jpg" alt="Hand selecting ripe wheat in a golden field at sunrise" />
+        <figcaption>Choosing the grain before it ever becomes flour</figcaption>
+      </figure>
+    </section>
+
+    <section class="craft" id="craft">
+      <div class="craft__intro">
+        <p class="eyebrow">The craft</p>
+        <h2>Soil. Grain. Stone. Fire.</h2>
+        <p>
+          Six quiet steps. Nothing extra. The same patience the seed asks of
+          the earth.
+        </p>
+      </div>
+
+      <article class="chapter">
+        <div class="chapter__img">
+          <img src="assets/wheatfield.jpg" alt="Golden wheat field at dusk" />
+        </div>
+        <div class="chapter__text">
+          <span>01</span>
+          <h3>The field</h3>
+          <p>
+            Everything starts under open sky. Ripe ears, warm light, and a
+            harvest that still feels like farming — not a commodity.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter chapter--flip">
+        <div class="chapter__img">
+          <img src="assets/gatheringwheat.jpg" alt="Wheat berries pouring into a wooden bowl" />
+        </div>
+        <div class="chapter__text">
+          <span>02</span>
+          <h3>The grain</h3>
+          <p>
+            Whole berries, golden and intact. We keep them that way until the
+            bake, so the flour is still alive with oil and scent.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter">
+        <div class="chapter__img">
+          <img src="assets/grindingwheat1.jpg" alt="Wheat poured into a wooden stone mill" />
+        </div>
+        <div class="chapter__text">
+          <span>03</span>
+          <h3>The mill</h3>
+          <p>
+            Stone and wood. A slow grind. Flour falls like dust from the
+            earth — pale, warm, and fragrant.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter chapter--flip">
+        <div class="chapter__img">
+          <img src="assets/addingingrediants.jpg" alt="Measuring flour beside a jar of sourdough starter" />
+        </div>
+        <div class="chapter__text">
+          <span>04</span>
+          <h3>The mix</h3>
+          <p>
+            Fresh flour, water, salt, and a jar of wild starter that lives on
+            our counter. No yeast packets. No shortcuts.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter">
+        <div class="chapter__img">
+          <img src="assets/strechandfold.jpg" alt="Stretching and folding sourdough in a glass bowl" />
+        </div>
+        <div class="chapter__text">
+          <span>05</span>
+          <h3>The fold</h3>
+          <p>
+            Hands in the dough. Stretch, rest, fold. Strength is built slowly,
+            the way roots find water in dark soil.
+          </p>
+        </div>
+      </article>
+
+      <article class="chapter chapter--flip">
+        <div class="chapter__img">
+          <img src="assets/oven.jpg" alt="Sourdough loaf with wheat-ear scoring sliding into a home oven" />
+        </div>
+        <div class="chapter__text">
+          <span>06</span>
+          <h3>The fire</h3>
+          <p>
+            Scored with a wheat ear — our mark — then slid into a home oven.
+            Steam, heat, and the first crackle of crust.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <section class="loaf-band">
+      <div class="loaf-band__copy">
+        <p class="eyebrow">The loaf</p>
+        <h2>Opened at the table, still warm</h2>
+        <p>
+          An open crumb, a deep crust, a scent of toasted wheat. This is what
+          the seed was always becoming.
+        </p>
+      </div>
+      <div class="loaf-band__img">
+        <img src="assets/cuttingbread.jpg" alt="Sliced country loaf on a wooden board in a home kitchen" />
+      </div>
+    </section>
+
+    <section class="loaves" id="loaves">
+      <div class="loaves__head">
+        <p class="eyebrow">This week</p>
+        <h2>Loaves from our kitchen</h2>
+        <p>Small batches. Reserved ahead. Picked up from home.</p>
+      </div>
+      <div class="loaves__grid">
+        <article class="card">
+          <div class="card__meta">
+            <h3>Country sourdough</h3>
+            <p>Wheat-ear score, dark crust, open crumb.</p>
+          </div>
+          <span class="card__price">The daily loaf</span>
+        </article>
+        <article class="card">
+          <div class="card__meta">
+            <h3>Stone-milled wheat</h3>
+            <p>Freshly ground berries, nutty and sweet.</p>
+          </div>
+          <span class="card__price">Whole grain</span>
+        </article>
+        <article class="card">
+          <div class="card__meta">
+            <h3>Seeded country</h3>
+            <p>Toasted seeds over a long-fermented dough.</p>
+          </div>
+          <span class="card__price">Weekend bake</span>
+        </article>
+        <article class="card">
+          <div class="card__meta">
+            <h3>The quiet loaf</h3>
+            <p>A softer crumb for the table — still wild yeast.</p>
+          </div>
+          <span class="card__price">By request</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="order__panel">
+        <p class="eyebrow">Reserve</p>
+        <h2>Take a loaf home</h2>
+        <p>
+          We bake a handful of loaves each week. Tell us what you want, and
+          we will set one aside for pickup.
+        </p>
+        <form class="order__form" onsubmit="event.preventDefault();">
+          <label>
+            Your name
+            <input type="text" placeholder="Full name" />
+          </label>
+          <label>
+            Loaf
+            <select>
+              <option>Country sourdough</option>
+              <option>Stone-milled wheat</option>
+              <option>Seeded country</option>
+              <option>The quiet loaf</option>
+            </select>
+          </label>
+          <label>
+            Note
+            <textarea rows="3" placeholder="Pickup day, extras, a hello…"></textarea>
+          </label>
+          <button class="btn btn--gold" type="submit">Hold my loaf</button>
+        </form>
+        <p class="order__aside">UI only for now — the form does not send yet.</p>
+      </div>
+      <div class="order__side">
+        <img src="assets/logo.jpeg" alt="Khabzjiï loaf logo" />
+        <dl>
+          <div>
+            <dt>Bake days</dt>
+            <dd>Thursday · Saturday</dd>
+          </div>
+          <div>
+            <dt>Pickup</dt>
+            <dd>From our home kitchen</dd>
+          </div>
+          <div>
+            <dt>Batch size</dt>
+            <dd>A dozen loaves, never more</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p class="script">Khabzjiï</p>
+      <p>From soil to crust, baked at home.</p>
+    </div>
+    <p>© 2026 Khabzjiï</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
