@@ -806,6 +806,8 @@ p {
     width: 100%;
   }
   .reveal{
+    opacity: 1;
+    transform: none;
     animation: none;
   }
 }
