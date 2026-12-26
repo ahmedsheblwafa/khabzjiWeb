@@ -805,6 +805,9 @@ p {
   .menu img{
     width: 100%;
   }
+  .reveal{
+    animation: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
