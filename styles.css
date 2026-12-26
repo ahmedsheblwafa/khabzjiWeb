@@ -722,6 +722,15 @@ p {
   animation: rise 0.9s var(--ease) forwards;
 }
 
+.menu {
+  width: 100%;
+}
+
+.menu img{
+  width: 60%;
+  margin: 0 auto;
+}
+
 @keyframes rise {
   to {
     opacity: 1;
@@ -732,6 +741,10 @@ p {
 @media (max-width: 980px) {
   .hero h1 {
     font-size: clamp(2.8rem, 14vw, 4.4rem);
+  }
+
+  .hero__scroll {
+    display: none;
   }
 
   .nav__links,
@@ -787,6 +800,10 @@ p {
     flex-direction: column;
     align-items: start;
     gap: 1rem;
+  }
+
+  .menu img{
+    width: 100%;
   }
 }
 

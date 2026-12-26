@@ -31,10 +31,9 @@
     <nav class="nav__links" id="navLinks">
       <a href="#story">Story</a>
       <a href="#craft">Craft</a>
-      <a href="#loaves">Loaves</a>
-      <a href="#order">Order</a>
+      <a href="./menu.html">Menu</a>
     </nav>
-    <a class="nav__cta" href="#order">Reserve a loaf</a>
+    <a class="nav__cta" href="https://wa.me/+201015943784">Reserve a loaf</a>
     <button class="nav__toggle" id="navToggle" aria-label="Open menu">
       <span></span><span></span>
     </button>
@@ -55,12 +54,13 @@
           <em>of wet earth</em>
         </h1>
         <p class="hero__lead">
-          Sourdough milled, folded, and fired in a kitchen — not a factory.
+          Sourdough folded and fired in a kitchen — not a factory.
           Every loaf begins as a seed waiting in the soil.
         </p>
         <div class="hero__actions">
-          <a class="btn btn--gold" href="#order">Order this week</a>
-          <a class="btn btn--ghost" href="#story">The journey</a>
+          <a class="btn btn--gold" target="_blank" href="https://wa.me/+201015943784">Order this week</a>
+          <a class="btn btn--ghost" href="./menu.html
+          ">See our Menu</a>
         </div>
       </div>
       <a class="hero__scroll" href="#story">
@@ -91,17 +91,13 @@
         </p>
         <p>
           We follow the grain the way it wants to be followed: harvested with
-          care, stone-milled when we bake, mixed by feel, folded until the
+          care, mixed by feel, folded until the
           dough holds light. You taste the field in every slice.
         </p>
         <ul class="facts">
           <li>
             <strong>Home kitchen</strong>
             <span>Small batches, never rushed</span>
-          </li>
-          <li>
-            <strong>Whole grain</strong>
-            <span>Milled close to bake day</span>
           </li>
           <li>
             <strong>Wild yeast</strong>
@@ -262,54 +258,7 @@
       </div>
     </section>
 
-    <section class="order" id="order">
-      <div class="order__panel">
-        <p class="eyebrow">Reserve</p>
-        <h2>Take a loaf home</h2>
-        <p>
-          We bake a handful of loaves each week. Tell us what you want, and
-          we will set one aside for pickup.
-        </p>
-        <form class="order__form" onsubmit="event.preventDefault();">
-          <label>
-            Your name
-            <input type="text" placeholder="Full name" />
-          </label>
-          <label>
-            Loaf
-            <select>
-              <option>Country sourdough</option>
-              <option>Stone-milled wheat</option>
-              <option>Seeded country</option>
-              <option>The quiet loaf</option>
-            </select>
-          </label>
-          <label>
-            Note
-            <textarea rows="3" placeholder="Pickup day, extras, a hello…"></textarea>
-          </label>
-          <button class="btn btn--gold" type="submit">Hold my loaf</button>
-        </form>
-        <p class="order__aside">UI only for now — the form does not send yet.</p>
-      </div>
-      <div class="order__side">
-        <img src="assets/logo.jpeg" alt="Khabzjiï loaf logo" />
-        <dl>
-          <div>
-            <dt>Bake days</dt>
-            <dd>Thursday · Saturday</dd>
-          </div>
-          <div>
-            <dt>Pickup</dt>
-            <dd>From our home kitchen</dd>
-          </div>
-          <div>
-            <dt>Batch size</dt>
-            <dd>A dozen loaves, never more</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
+
   </main>
 
   <footer class="footer">

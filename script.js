@@ -43,7 +43,6 @@ if ("IntersectionObserver" in window) {
 const video = document.querySelector(".hero video");
 const mobileQuery = window.matchMedia("(max-width: 767px)");
 
-console.log(mobileQuery.matches);
 function updateVideo() {
   const source = mobileQuery.matches
     ? "assets/Ad2.mp4"
@@ -58,4 +57,4 @@ function updateVideo() {
 }
 
 updateVideo();
-video?.play().catch(() => { });
+
