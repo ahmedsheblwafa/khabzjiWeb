@@ -45,8 +45,8 @@ const mobileQuery = window.matchMedia("(max-width: 767px)");
 
 function updateVideo() {
   const source = mobileQuery.matches
-    ? "assets/Ad2.mp4"
-    : "assets/hero.mp4";
+    ? "assets/Ad2-ezgif.com-video-compressor.webm"
+    : "assets/hero-ezgif.com-video-compressor.webm";
 
   if (video.dataset.currentSource !== source) {
     video.src = source;
